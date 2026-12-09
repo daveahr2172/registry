@@ -16,7 +16,7 @@ variable "namespace" {
 variable "image" {
   description = "Workspace image supporting arbitrary UIDs, /home/user, and an entrypoint that executes the supplied command."
   type        = string
-  default     = "quay.io/devfile/base-developer-image:ubi9-latest@sha256:51f3272c6944a13d7e8647fcfe4981e66b48a133f17980c3927786735822b12c"
+  default     = "quay.io/devfile/base-developer-image:ubi9-latest@sha256:7a7d9ee0ce34a765eeab66addda731b2d545ba480eef2ac69c872ed9a01b3902"
   validation {
     condition     = length(trimspace(var.image)) > 0
     error_message = "Provide an OpenShift-compatible workspace image."
